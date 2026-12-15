@@ -1,14 +1,14 @@
 {
-  "display_name": "Dart 3.14.2, test 1.33.0",
+  "display_name": "Dart 3.14.3, test 1.34.0",
   "language": [
     "Dart",
-    "3.14.2"
+    "3.14.3"
   ],
   "test_framework": [
     "test",
-    "1.33.0"
+    "1.34.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/dart_test:e7d47cb@sha256:75181844d0513e22f02c9bcd59aedfd2e45bdac34e098b717588e0d09135727c",
+  "image_name": "ghcr.io/cyber-dojo-languages/dart_test:e5cf555@sha256:8952eeead2046010cb59331ddb8d168f020f4636e18540f3a85be861d30c909b",
   "visible_filenames": [
     "test/hiker_test.dart",
     "test/expect_matchers_test.dart",
